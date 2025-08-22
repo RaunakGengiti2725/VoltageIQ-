@@ -2,7 +2,8 @@ import { Outlet, Link } from 'react-router-dom'
 
 function TopNav() {
   return (
-    <header className="bg-white border-b-4 border-blue-600 shadow-lg sticky top-0 z-50">
+    <header className="bg-white shadow-lg sticky top-0 z-50 border-b-4 border-transparent">
+      <div className="absolute bottom-0 left-0 right-0 h-1.5 flowing-aqua-gradient"></div>
       <div className="mx-auto max-w-7xl px-6 py-4">
         <div className="flex items-center justify-between">
           <Link to="/" className="flex items-center space-x-4">
@@ -43,7 +44,8 @@ export default function Layout({ children }: { children: React.ReactNode }) {
         {children}
         <Outlet />
       </main>
-      <footer className="bg-white border-t-4 border-blue-600 py-12 text-center shadow-lg">
+      <footer className="bg-white py-12 text-center shadow-lg relative border-t-4 border-transparent">
+        <div className="absolute top-0 left-0 right-0 h-1.5 flowing-aqua-gradient"></div>
         <div className="mx-auto max-w-7xl px-6">
           <div className="flex flex-col items-center space-y-4">
             <div className="flex items-center space-x-3">

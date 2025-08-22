@@ -2,7 +2,8 @@ import { Link } from 'react-router-dom'
 
 export default function Navbar() {
   return (
-    <header className="bg-white border-b-4 border-blue-600 shadow-lg sticky top-0 z-50">
+    <header className="bg-white shadow-lg sticky top-0 z-50 border-b-4 border-transparent relative">
+      <div className="absolute bottom-0 left-0 right-0 h-1.5 flowing-aqua-gradient"></div>
       <div className="mx-auto max-w-7xl px-6 py-4">
         <div className="flex items-center justify-between">
           <Link to="/" className="flex items-center space-x-4">
